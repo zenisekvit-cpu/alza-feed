@@ -5,17 +5,17 @@
     <ean>08593085165372</ean>
     <sku>KAPSA-001-VIC</sku>
     <stock>0</stock>
-    <price_with_vat>690.00</price_with_vat>
-    <price_without_vat>570.25</price_without_vat>
+    <price_with_vat>790.00</price_with_vat>
+    <price_without_vat>652.89</price_without_vat>
     <vat>21</vat>
   </product>
   <product>
     <name>KAPSA Penezenka - Oranzova</name>
     <ean>08593085165310</ean>
     <sku>KAPSA-001-ORA</sku>
-    <stock>10</stock>
-    <price_with_vat>690.00</price_with_vat>
-    <price_without_vat>570.25</price_without_vat>
+    <stock>6</stock>
+    <price_with_vat>790.00</price_with_vat>
+    <price_without_vat>652.89</price_without_vat>
     <vat>21</vat>
   </product>
   <product>
@@ -23,33 +23,33 @@
     <ean>08593085165365</ean>
     <sku>KAPSA-001-MOD</sku>
     <stock>0</stock>
-    <price_with_vat>690.00</price_with_vat>
-    <price_without_vat>570.25</price_without_vat>
+    <price_with_vat>790.00</price_with_vat>
+    <price_without_vat>652.89</price_without_vat>
     <vat>21</vat>
   </product>
   <product>
     <name>KAPSA Penezenka - Cerna</name>
     <ean>08593085165327</ean>
     <sku>KAPSA-001-CRN</sku>
-    <stock>30</stock>
-    <price_with_vat>690.00</price_with_vat>
-    <price_without_vat>570.25</price_without_vat>
+    <stock>0</stock>
+    <price_with_vat>790.00</price_with_vat>
+    <price_without_vat>652.89</price_without_vat>
     <vat>21</vat>
   </product>
   <product>
     <name>KAPSA Penezenka - Zlata</name>
     <ean>08593085165334</ean>
     <sku>KAPSA-001-ZLA</sku>
-    <stock>6</stock>
-    <price_with_vat>690.00</price_with_vat>
-    <price_without_vat>570.25</price_without_vat>
+    <stock>1</stock>
+    <price_with_vat>790.00</price_with_vat>
+    <price_without_vat>652.89</price_without_vat>
     <vat>21</vat>
   </product>
   <product>
     <name>KAPSA Penezenka - Stribrna</name>
     <ean>08593085165303</ean>
     <sku>KAPSA-001-STR</sku>
-    <stock>40</stock>
+    <stock>26</stock>
     <price_with_vat>690.00</price_with_vat>
     <price_without_vat>570.25</price_without_vat>
     <vat>21</vat>
@@ -58,21 +58,21 @@
     <name>KAPSA Penezenka - Cervena</name>
     <ean>08593085165358</ean>
     <sku>KAPSA-001-CER</sku>
-    <stock>10</stock>
-    <price_with_vat>690.00</price_with_vat>
-    <price_without_vat>570.25</price_without_vat>
+    <stock>7</stock>
+    <price_with_vat>790.00</price_with_vat>
+    <price_without_vat>652.89</price_without_vat>
     <vat>21</vat>
   </product>
   <product>
     <name>KAPSA Penezenka - Zelena</name>
     <ean>08593085165341</ean>
     <sku>KAPSA-001-ZEL</sku>
-    <stock>10</stock>
-    <price_with_vat>690.00</price_with_vat>
-    <price_without_vat>570.25</price_without_vat>
+    <stock>2</stock>
+    <price_with_vat>790.00</price_with_vat>
+    <price_without_vat>652.89</price_without_vat>
     <vat>21</vat>
   </product>
-   <product>
+  <product>
     <name>KAPSA Klicenka - Duha</name>
     <ean>08593085165389</ean>
     <sku>KAPSA-KL-VIC</sku>
@@ -125,5 +125,5 @@
     <price_with_vat>590.00</price_with_vat>
     <price_without_vat>487.60</price_without_vat>
     <vat>21</vat>
-  </product> 
+  </product>
 </products>
